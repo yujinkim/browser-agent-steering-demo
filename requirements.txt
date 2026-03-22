@@ -1,0 +1,5 @@
+flask
+anthropic==0.86.0
+browser-use==0.1.40
+langchain-anthropic==0.3.3
+playwright==1.58.0

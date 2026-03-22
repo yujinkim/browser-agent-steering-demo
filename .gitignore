@@ -1,0 +1,7 @@
+venv/
+node_modules/
+.claude/
+.env
+__pycache__/
+*.pyc
+get-pip.py
